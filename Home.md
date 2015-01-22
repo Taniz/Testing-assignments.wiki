@@ -3,16 +3,24 @@ Test Case Id: 01
 Owned: Taniz  
 Date: 22.1.2015  
 
+##Tausta info
+Firefox ja Chrome
+Tunnus: testi9000@hotmail.com
+Pass: testi9000
 
 
-1. Kirjaudu sisään contriboardiin [Contriboard](http://contriboard.n4sjamk.org/login)
+1. Aukaise Firefox ja kirjaudu sisään contriboardiin yllä olevilla tunnuksilla [Contriboard](http://contriboard.n4sjamk.org/login)
 2. Luo boardi
 3. Luo ticketti
 4. Aukaise ticketti ja editoi tietoa, pidä editointi auki
-5. Pyydä kaveria poistamaan ticketti
+5. Aukaise chrome ja kirjaudu samoilla tunnuksilla sisään
+6. Yritä poistaa editoinnissa olevaa tickettiä
 
-Jos ticketin poistaminen estettiin, PASS!
+Jos ticketin poistaminen estettiin, PASS
+Jos ticketti pystyttiin poistaa, FAIL
 
+
+---------------------------------------
 
 Test Case Name:Test Case 2  
 Test Case Id: 02  
@@ -20,7 +28,7 @@ Owned: Taniz
 Date: 22.1.2015  
 
 
-# Testing tools
+### Testing tools
 Firefox
 
 
