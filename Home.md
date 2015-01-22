@@ -4,10 +4,12 @@ Owned: Taniz
 Date: 22.1.2015  
 
 ### Tausta info
-Firefox ja Chrome
-Tunnus: testi9000@hotmail.com
-Pass: testi9000
+Firefox ja Chrome  
+Tunnus: testi9000@hotmail.com  
+Pass: testi9000  
 
+
+### Testi ohjeet
 
 1. Aukaise Firefox ja kirjaudu sisään contriboardiin yllä olevilla tunnuksilla [Contriboard](http://contriboard.n4sjamk.org/login)
 2. Luo boardi
