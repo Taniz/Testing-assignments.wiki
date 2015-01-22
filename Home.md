@@ -11,6 +11,8 @@ Tunnus: testi9000@hotmail.com
 Pass: testi9000  
 
 
+moi
+
 ### Testi ohjeet
 
 1. Aukaise Firefox ja kirjaudu sisään contriboardiin yllä olevilla tunnuksilla [Contriboard](http://contriboard.n4sjamk.org/login)
