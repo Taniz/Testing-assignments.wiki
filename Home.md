@@ -4,7 +4,9 @@ Owned: Taniz
 Date: 22.1.2015  
 
 ### Tausta info
-Firefox ja Chrome  
+Alusta: Windows 7 Professional, Service Pack 1  
+Firefox 35.0
+Chrome Version 39.0.2171.99 m (64-bit)  
 Tunnus: testi9000@hotmail.com  
 Pass: testi9000  
 
@@ -12,8 +14,8 @@ Pass: testi9000
 ### Testi ohjeet
 
 1. Aukaise Firefox ja kirjaudu sisään contriboardiin yllä olevilla tunnuksilla [Contriboard](http://contriboard.n4sjamk.org/login)
-2. Luo boardi
-3. Luo ticketti
+2. Luo boardi nimellä testi
+3. Luo ticketti nimellä derp
 4. Aukaise ticketti ja editoi tietoa, pidä editointi auki
 5. Aukaise chrome ja kirjaudu samoilla tunnuksilla sisään
 6. Yritä poistaa editoinnissa olevaa tickettiä
