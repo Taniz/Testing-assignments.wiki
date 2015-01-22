@@ -3,7 +3,7 @@ Test Case Id: 01
 Owned: Taniz  
 Date: 22.1.2015  
 
-##Tausta info
+### Tausta info
 Firefox ja Chrome
 Tunnus: testi9000@hotmail.com
 Pass: testi9000
