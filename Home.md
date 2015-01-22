@@ -1,4 +1,4 @@
-**Test Case Name:Test Case 1 ** 
+Test Case Name:Test Case 1  
 Test Case Id: 01  
 Owned: Taniz  
 Date: 22.1.2015  
