@@ -1,11 +1,11 @@
-Test Case Name:Test Case 1  
+##Test Case: Saman aikaisen käytön testaus  
 Test Case Id: 01  
 Owned: Taniz  
 Date: 22.1.2015  
 
 ### Tausta info
 Alusta: Windows 7 Professional, Service Pack 1  
-Firefox 35.0
+Firefox 35.0  
 Chrome Version 39.0.2171.99 m (64-bit)  
 Tunnus: testi9000@hotmail.com  
 Pass: testi9000  
@@ -20,7 +20,7 @@ Pass: testi9000
 5. Aukaise chrome ja kirjaudu samoilla tunnuksilla sisään
 6. Yritä poistaa editoinnissa olevaa tickettiä
 
-Jos ticketin poistaminen estettiin, PASS
+Jos ticketin poistaminen estettiin, PASS  
 Jos ticketti pystyttiin poistaa, FAIL
 
 
