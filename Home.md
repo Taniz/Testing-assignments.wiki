@@ -21,7 +21,7 @@ Pass: testi9000
 6. Yritä poistaa editoinnissa olevaa tickettiä
 
 Jos ticketin poistaminen estettiin, PASS  
-Jos ticketti pystyttiin poistaa, FAIL
+Jos ticketti pystyttiin poistaa, FAIL  
 
 
 ---------------------------------------
@@ -43,8 +43,8 @@ Firefox 35.0
 2. Paina register  
 3. Yritä luoda käyttäjä testi1@hotmail.com salasana testi1  
 
-Jos vastaukseksi ei tule validate fail, niin testi on PASS
-Jos vastaukseksi tulee validate fail, niin testi on FAIL 
+Jos vastaukseksi ei tule validate fail, niin testi on PASS   
+Jos vastaukseksi tulee validate fail, niin testi on FAIL    
 
 
 
@@ -72,8 +72,8 @@ Pass: testi9000
 5. Boardin nimen luonnissa painat CTRL + V jolloin kaikki aikaisemmin kopioitu teksti tulee boardin nimeksi.
 
 
-Jos Boardin luominen onnistuu, testi on PASS.
-Jos Boardin luominen epäonnistuu, testi on FAIL.
+Jos Boardin luominen onnistuu, testi on PASS.   
+Jos Boardin luominen epäonnistuu, testi on FAIL.   
 
 
 ---------------------------------------
@@ -101,5 +101,5 @@ Pass: testi9000
 6. Luo uusi ticketti jonka nimeksi laitat juuri kopioimasi teksti, eli paina hiirellä nimeämis kenttään ja paina CTRl + V
 
 
-Jos ticketin luonti onnistuu, testi on PASS
-Jos ticketin luonti epäonnistuu, testi on FAIL
+Jos ticketin luonti onnistuu, testi on PASS   
+Jos ticketin luonti epäonnistuu, testi on FAIL   
