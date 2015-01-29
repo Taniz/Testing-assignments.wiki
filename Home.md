@@ -72,3 +72,32 @@ Pass: testi9000
 
 Jos Boardin luominen onnistuu, testi on PASS.
 Jos Boardin luominen epäonnistuu, testi on FAIL.
+
+
+---------------------------------------
+
+### Test Case: Boardin ticketin luominen     
+Test Case Id: 04   
+Owned: Taniz  
+Date: 29.1.2015 
+
+
+ ### Tausta infoa    
+Alusta: Windows 7 Professional, Service Pack 1  
+Firefox 35.0   
+Tunnus: testi9000@hotmail.com  
+Pass: testi9000 
+
+
+### Testin suoritus   
+
+1. Aukaise Firefox ja kirjaudu sisään contriboardiin yllä olevilla tunnuksilla [Contriboard](http://contriboard.n4sjamk.org/login)
+2. Aukaise uusi tabi Firefoxissa ja mene sivulle [Sivu](http://www.degraeve.com/reference/specialcharacters.php)
+3. Paina hiirellä johonkin sivulle (ei hyperlinkkiin), paina CTRL + A, paina CTRl + C
+4. Mene takaisin Contriboardiin.
+5. Luo uusi Boardi nimellä testi
+6. Luo uusi ticketti jonka nimeksi laitat juuri kopioimasi teksti, eli paina hiirellä nimeämis kenttään ja paina CTRl + V
+
+
+Jos ticketin luonti onnistuu, testi on PASS
+Jos ticketin luonti epäonnistuu, testi on FAIL
