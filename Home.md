@@ -42,7 +42,9 @@ Firefox 35.0
 1. Mene Contriboardin sivuille [Contriboard](http://contriboard.n4sjamk.org/login)  
 2. Paina register  
 3. Yritä luoda käyttäjä testi1@hotmail.com salasana testi1  
-4. Jos vastaukseksi tulee validate fail niin testi on FAIL jos ei niin PASS.  
+
+Jos vastaukseksi ei tule validate fail, niin testi on PASS
+Jos vastaukseksi tulee validate fail, niin testi on FAIL 
 
 
 
