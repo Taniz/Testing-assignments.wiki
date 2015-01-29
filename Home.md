@@ -26,18 +26,18 @@ Jos ticketti pystyttiin poistaa, FAIL
 
 ---------------------------------------
 
-Test Case Name:Test Case 2  
+### Test Case Name:Test Case 2  
 Test Case Id: 02  
 Owned: Taniz  
-Date: 22.1.2015  
+Date: 29.1.2015  
 
 
 ### Testing tools
-Firefox
+Alusta: Windows 7 Professional, Service Pack 1  
+Firefox 35.0  
 
 
 1. Mene Contriboardin sivuille [Contriboard](http://contriboard.n4sjamk.org/login)
 2. Paina register
 3. Yritä luoda käyttäjä testi1@hotmail.com salasana testi1
-4. Tulos = validate failed?
-5. Koita sama chromella
+4. Jos vastaukseksi tulee validate fail niin testi on FAIL jos ei niin PASS.
